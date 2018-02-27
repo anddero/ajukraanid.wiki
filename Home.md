@@ -1,7 +1,7 @@
 # Welcome to the ajukraanid wiki!
 
 ## Vahearuanne
-* Nils-
+* Nils - backend saab HTTP requestide peale tekitada mänge, nende mängudega saab liituda, kui liituda ei saa, tagastab backend API vastava teada mis on meie documentatsioonis kirjas.
 
 ## News:
 * [Feb 26th, 2018] Decided not to use routing (sub-pages) for the Vue front-end.
