@@ -1,5 +1,8 @@
 # Welcome to the ajukraanid wiki!
 
+## Vahearuanne
+* Nils-
+
 ## News:
 * [Feb 26th, 2018] Decided not to use routing (sub-pages) for the Vue front-end.
 * [Feb 21st, 2018] Decided to use `org.json` library instead of Google's `gson` for JSON parsing.
