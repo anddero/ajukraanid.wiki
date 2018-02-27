@@ -3,7 +3,7 @@
 ## Vahearuanne (27. veebruar)
 
 ### Lühiülevaade
-Projekti front-end ja back-end saavad omavahel suhelda HTTP päringute kaudu JSON sõnumeid vahetades. Mänge saab luua ning mänijad saavad mängudega ühineda, kogu andmebaas on hetkel mälus ning kaob programmi seiskamisel. Veel on vaja luua taustaprotsess, mis sünkroniseerib mälus olevat andmebaasi füüsilise MySQL andmebaasiga ning front-end'i on vaja luua ka nö lobby vaade, kus kuvatakse mänguga ühinenute nimekiri.
+Projekti front-end ja back-end saavad omavahel suhelda HTTP päringute kaudu JSON sõnumeid vahetades. Mänge saab luua ning mängijad saavad mängudega ühineda, kogu andmebaas on hetkel mälus ning kaob programmi seiskamisel. Veel on vaja luua taustaprotsess, mis sünkroniseerib mälus olevat andmebaasi füüsilise MySQL andmebaasiga ning front-end'i on vaja luua ka nö lobby vaade, kus kuvatakse mänguga ühinenute nimekiri.
 
 ### Probleemid
 * [Lahendatud 26. veebr] AJAX päringutele saadud vastuseid ei olnud võimalik lugeda Response objektide seest.
