@@ -1,7 +1,23 @@
 # Welcome to the ajukraanid wiki!
 
-## Vahearuanne
+## Vahearuanne (27. veebruar)
+
+### Lühiülevaade
+Projekti front-end ja back-end saavad omavahel suhelda HTTP päringute kaudu JSON sõnumeid vahetades. Mänge saab luua ning mänijad saavad mängudega ühineda, kogu andmebaas on hetkel mälus ning kaob programmi seiskamisel. Veel on vaja luua taustaprotsess, mis sünkroniseerib mälus olevat andmebaasi füüsilise MySQL andmebaasiga ning front-end'i on vaja luua ka nö lobby vaade, kus kuvatakse mänguga ühinenute nimekiri.
+
+### Probleemid
+* [Lahendatud 26. veebr] AJAX päringutele saadud vastuseid ei olnud võimalik lugeda Response objektide seest.
+* [Lahendatud] Kuidas peaks toimuma mälus oleva andmebaasi sünkroniseerimine füüsilise MySQL andmebaasiga. (Toimub taustal automaatselt ning iga päringu peale käivitatakse eraldi lõimes protsess, mis viib muudatuse läbi SQL päringuga.)
+
+### Raport tehtud töödest
+* Kõik koos - pandud paika JSON päringute struktuur, mille abil front-end ja back-end suhtlevad.
 * Nils - backend saab HTTP requestide peale tekitada mänge, nende mängudega saab liituda, kui liituda ei saa, tagastab backend API vastava teada mis on meie documentatsioonis kirjas.
+* Andero - MySQL server on üles seatud ning loodud on tabelid `players` ja `games`, koos vajalike välisvõtmetega. MySQL andmebaasitabelitele vastavad Java klassid on loodud `database` paketti.
+* Aivar - KIRJUTA SIIA MIDAGI
+
+### I iteratsiooni kasutuslood
+* Mängu host soovib luua uut mängu. Vajutab esilehel vastavale nupule ning talle kuvatakse uue mängu kood, mille abil mängijad saavad ühineda, ning ka nimekiri ühinenud mängijatest (`lobby` vaade).
+* Mängija soovib mänguga ühineda. Vajutab esilehel vastavale nupule, misjärel sisestab oma mängijanime ja mängu koodi. Mängija lisatakse mänguga ühinetute nimekirja ning seda sama nimekirja näeb oma seadmest ka mängija.
 
 ## News:
 * [Feb 26th, 2018] Decided not to use routing (sub-pages) for the Vue front-end.
