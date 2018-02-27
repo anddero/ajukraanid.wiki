@@ -19,6 +19,8 @@ Projekti front-end ja back-end saavad omavahel suhelda HTTP päringute kaudu JSO
 * Mängu host soovib luua uut mängu. Vajutab esilehel vastavale nupule ning talle kuvatakse uue mängu kood, mille abil mängijad saavad ühineda, ning ka nimekiri ühinenud mängijatest (`lobby` vaade).
 * Mängija soovib mänguga ühineda. Vajutab esilehel vastavale nupule, misjärel sisestab oma mängijanime ja mängu koodi. Mängija lisatakse mänguga ühinetute nimekirja ning seda sama nimekirja näeb oma seadmest ka mängija.
 
+**Kõik vastavad task'id on Trellos (allpool link).**
+
 ## News:
 * [Feb 26th, 2018] Decided not to use routing (sub-pages) for the Vue front-end.
 * [Feb 21st, 2018] Decided to use `org.json` library instead of Google's `gson` for JSON parsing.
