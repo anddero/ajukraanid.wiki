@@ -13,8 +13,7 @@ Projekti front-end ja back-end saavad omavahel suhelda HTTP päringute kaudu JSO
 * Kõik koos - pandud paika JSON päringute struktuur, mille abil front-end ja back-end suhtlevad.
 * Nils - backend saab HTTP requestide peale tekitada mänge, nende mängudega saab liituda, kui liituda ei saa, tagastab backend API vastava teada mis on meie documentatsioonis kirjas.
 * Andero - MySQL server on üles seatud ning loodud on tabelid `players` ja `games`, koos vajalike välisvõtmetega. MySQL andmebaasitabelitele vastavad Java klassid on loodud `database` paketti.
-* Aivar - Frontend suhtleb backendiga JSON päringute kaudu. Mängija saab luua mängu ning liituda mänguga. 
-
+* Aivar - Valmis on mängu loomise vaade, mänguga ühinemise vaade ja menüü. Mängija saab liituda luua mängu ja liituda mänguga. Suhtlus backendiga toimub JSON päringute kaudu. Lõpptulemusena jõuab mängija lobby-sse või vale koodi puhul kuvatakse talle veateadet.
 ### I iteratsiooni kasutuslood
 * Mängu host soovib luua uut mängu. Vajutab esilehel vastavale nupule ning talle kuvatakse uue mängu kood, mille abil mängijad saavad ühineda, ning ka nimekiri ühinenud mängijatest (`lobby` vaade).
 * Mängija soovib mänguga ühineda. Vajutab esilehel vastavale nupule, misjärel sisestab oma mängijanime ja mängu koodi. Mängija lisatakse mänguga ühinetute nimekirja ning seda sama nimekirja näeb oma seadmest ka mängija.
