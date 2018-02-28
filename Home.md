@@ -20,6 +20,13 @@ Projekti front-end ja back-end saavad omavahel suhelda HTTP päringute kaudu JSO
 
 **Kõik vastavad task'id on Trellos (allpool link).**
 
+### 5 lean põhimõtet, mida järgima hakkame
+* Vähendame raiskamist: ei tegele ootamisega ning täidame ülesanded kohe.
+* Loome informatsiooni: peame üleval Wikipeedia dokumentatsiooni.
+* Austame inimesi: Saame tiimis omavahel läbi ja kujundame mängu mängijale mõeldes.
+* Loome kvaliteeti: Pidev areng ja tagasiside.
+* Kiiresti edastamine: Loome lihtsa aga toimiva mängu ning lisafunktsioonidele keskendume siis, kui selleks vaba aega tekib.
+
 ## News:
 * [Feb 26th, 2018] Decided not to use routing (sub-pages) for the Vue front-end.
 * [Feb 21st, 2018] Decided to use `org.json` library instead of Google's `gson` for JSON parsing.
