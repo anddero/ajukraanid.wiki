@@ -23,16 +23,12 @@ Projekti front-end ja back-end saavad omavahel suhelda HTTP päringute kaudu JSO
 **Kõik vastavad task'id on Trellos (allpool link).**
 
 ### 5 lean põhimõtet, mida järgima hakkame
-* Vähendame raiskamist: ei tegele ootamisega ning täidame ülesanded kohe.
-* Loome informatsiooni: peame üleval Wikipeedia dokumentatsiooni.
+* Vähendame prügi: ei kirjuta ebavajalikke funktsionaalsuseid või ebavajalikult keeruliselt lihtsasti saavutatavat asja.
 * Austame inimesi: Saame tiimis omavahel läbi ja kujundame mängu mängijale mõeldes.
 * Loome kvaliteeti: Pidev areng ja tagasiside.
-* Kiiresti edastamine: Loome lihtsa aga toimiva mängu ning lisafunktsioonidele keskendume siis, kui selleks vaba aega tekib.
+* Kiiresti produkti loomine: Loome lihtsa aga toimiva mängu ning lisafunktsioonidele keskendume siis, kui selleks vaba aega tekib. See ei tähenda et peaks rämedalt ületunde tegema vaid seda, et alati tuleks kiiresti valmis saada MVP ja siis kliendi tagasiside põhjal seda edasi arendada.
+* Loo teadmisi - tehke code review-d, **dokumenteerige**, tehke wikit, kommenteerige koodi, jagage teadmisi. Tehke tööd nii, et peale selle tegeimist saate endale väärtuslikke lisateadmisi juurde.
 
-
-### Lean põhimõtted
-*Loo produkti kiirest - See ei tähenda et peaks rämedalt ületunde tegema vaid seda et alati tuleks kiiresti valmis saada MVP ja siis kliendi tagasiside põhjal seda edasi arendada.
-*Loo teadmisi - tehke code review-d, dokumenteerige, tehke wikit, kommenteerige koodi, jagage teadmisi. Tehke tööd nii, et peale selle tegeimist saate endale väärtuslikke lisateadmisi juurde.
 
 ## News:
 * [Feb 26th, 2018] Decided not to use routing (sub-pages) for the Vue front-end.
