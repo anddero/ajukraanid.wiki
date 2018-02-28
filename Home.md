@@ -6,9 +6,6 @@
 Projekti front-end ja back-end saavad omavahel suhelda HTTP päringute kaudu JSON sõnumeid vahetades. Mänge saab luua ning mängijad saavad mängudega ühineda, kogu andmebaas on hetkel mälus ning kaob programmi seiskamisel. Veel on vaja luua taustaprotsess, mis sünkroniseerib mälus olevat andmebaasi füüsilise MySQL andmebaasiga ning front-end'i on vaja luua ka nö lobby vaade, kus kuvatakse mänguga ühinenute nimekiri.
 
 
-### Lean põhimõtted
-Loo produkti kiirest - See ei tähenda et peaks rämedalt ületunde tegema vaid seda et alati tuleks kiiresti valmis saada MVP ja siis kliendi tagasiside põhjal seda edasi arendada.
-Loo teadmisi - tehke code review-d, dokumenteerige, tehke wikit, kommenteerige koodi, jagage teadmisi. Tehke tööd nii, et peale selle tegeimist saate endale väärtuslikke lisateadmisi juurde.
 ### Probleemid
 
 * [Lahendatud 26. veebr] AJAX päringutele saadud vastuseid ei olnud võimalik lugeda Response objektide seest.
@@ -31,6 +28,11 @@ Loo teadmisi - tehke code review-d, dokumenteerige, tehke wikit, kommenteerige k
 * Austame inimesi: Saame tiimis omavahel läbi ja kujundame mängu mängijale mõeldes.
 * Loome kvaliteeti: Pidev areng ja tagasiside.
 * Kiiresti edastamine: Loome lihtsa aga toimiva mängu ning lisafunktsioonidele keskendume siis, kui selleks vaba aega tekib.
+
+
+### Lean põhimõtted
+*Loo produkti kiirest - See ei tähenda et peaks rämedalt ületunde tegema vaid seda et alati tuleks kiiresti valmis saada MVP ja siis kliendi tagasiside põhjal seda edasi arendada.
+*Loo teadmisi - tehke code review-d, dokumenteerige, tehke wikit, kommenteerige koodi, jagage teadmisi. Tehke tööd nii, et peale selle tegeimist saate endale väärtuslikke lisateadmisi juurde.
 
 ## News:
 * [Feb 26th, 2018] Decided not to use routing (sub-pages) for the Vue front-end.
