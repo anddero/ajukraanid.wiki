@@ -1,5 +1,28 @@
 # Welcome to the ajukraanid wiki!
 
+## Retrospektiiv (13. märts)
+
+### STOP
+* Andmebaasi ei sünkroniseerita eraldi lõimes. Lugemisoperatsioonid tulevad nüüd otse mälust ning kirjutamisoperatsioonid uuendavad koheselt andmebaasi.
+* Nils tegi JSON requestid algul vales formaadis, saime selle korda, enam ei juhtu.
+* Oli konflikt frontendi koodi ülesehituses, saime lahendatud selle.
+
+### LESS
+* Wiki (jah see sama siin) on suht arusaamatu struktuuriga spagett. Teeme selle varsti korda.
+* Andero tegi enamiku suht viimastel nädalatel, peaks iga nädal natuke töötama.
+
+### KEEP
+* Aivari frontendi koodi ülesehitus jääb samaks.
+* Koos oleme piisavalt arutanud ja arutame ka edaspidi.
+
+### MORE
+* Tegime kohe esimeseks iteratsiooniks kogu töötava stacki (pinu). Teeme teiseks iteratsiooniks kogu korraliku MVP ka.
+* Asjad liiguvad ja oleme graafikus, aga võiks ette jõuda.
+
+### START
+* Aega pole, peame alustama aja leidmist.
+* Pole kuskile üles laadida kogu projekti (serverit, kuhu kõik saaks ligi veebiliidese testimiseks). Peame selle leidma.
+
 ## Vahearuanne (27. veebruar)
 
 ### Lühiülevaade
