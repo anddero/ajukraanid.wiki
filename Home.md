@@ -1,4 +1,24 @@
-# Welcome to the ajukraanid wiki!
+# Main Information
+
+## News:
+* [Mar 20th, 2018] Backend REST API is successfully running in AWS and publicly accessible with IP `18.220.101.130`
+* [Feb 26th, 2018] Decided not to use routing (sub-pages) for the Vue front-end.
+* [Feb 21st, 2018] Decided to use `org.json` library instead of Google's `gson` for JSON parsing.
+* [Feb 16th, 2018] Decided to use Vue instead of Aurelia.
+
+## Links that may be relevant:
+* Tasks: https://trello.com/invite/b/PBw4PIXQ/8dea8db36336f92e4e39c08fad8ef62e/ajukraanid
+
+## Meetings
+* [Feb 26th, 2018] https://docs.google.com/document/d/1XXBXNRyaNF9Lzpo4hAIwZ8KbkPT3GIeA3-0iBOrNL40/edit?usp=sharing
+
+## List of older documents:
+* JSON API messages structure initial agreement (created Feb 16th, 2018): https://docs.google.com/document/d/1erM992L6rel69VpvuuBZUjGbyLzvQiEfoj74RYLnVjU/edit?usp=sharing
+* Project initial plan (created Feb 12th, 2018): https://docs.google.com/document/d/1hVhyyuPHWNiXf8cuMcf1pd2ku63RmRehRQ1JDKXn8Y4/edit?usp=sharing
+
+**More and improved documentation on the project may be found in the `docs` directory.**
+
+# Praktikumiülesanded
 
 ## Retrospektiiv (13. märts)
 
@@ -51,21 +71,3 @@ Projekti front-end ja back-end saavad omavahel suhelda HTTP päringute kaudu JSO
 * Loome kvaliteeti: Pidev areng ja tagasiside.
 * Kiiresti produkti loomine: Loome lihtsa aga toimiva mängu ning lisafunktsioonidele keskendume siis, kui selleks vaba aega tekib. See ei tähenda et peaks rämedalt ületunde tegema vaid seda, et alati tuleks kiiresti valmis saada MVP ja siis kliendi tagasiside põhjal seda edasi arendada.
 * Loo teadmisi - tehke code review-d, **dokumenteerige**, tehke wikit, kommenteerige koodi, jagage teadmisi. Tehke tööd nii, et peale selle tegeimist saate endale väärtuslikke lisateadmisi juurde.
-
-
-## News:
-* [Feb 26th, 2018] Decided not to use routing (sub-pages) for the Vue front-end.
-* [Feb 21st, 2018] Decided to use `org.json` library instead of Google's `gson` for JSON parsing.
-* [Feb 16th, 2018] Decided to use Vue instead of Aurelia.
-
-## Links that may be relevant:
-* Tasks: https://trello.com/invite/b/PBw4PIXQ/8dea8db36336f92e4e39c08fad8ef62e/ajukraanid
-
-## Meetings
-* [Feb 26th, 2018] https://docs.google.com/document/d/1XXBXNRyaNF9Lzpo4hAIwZ8KbkPT3GIeA3-0iBOrNL40/edit?usp=sharing
-
-## List of older documents:
-* JSON API messages structure initial agreement (created Feb 16th, 2018): https://docs.google.com/document/d/1erM992L6rel69VpvuuBZUjGbyLzvQiEfoj74RYLnVjU/edit?usp=sharing
-* Project initial plan (created Feb 12th, 2018): https://docs.google.com/document/d/1hVhyyuPHWNiXf8cuMcf1pd2ku63RmRehRQ1JDKXn8Y4/edit?usp=sharing
-
-**More and improved documentation on the project may be found in the `docs` directory.**
