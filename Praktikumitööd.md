@@ -1,0 +1,1 @@
+Siia tulevad praktikumides tehtud punktiülesanded.
