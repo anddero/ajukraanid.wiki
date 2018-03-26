@@ -1,6 +1,7 @@
 # Main Information
 
 ## News:
+* [Mar 25th, 2018] Backend is on HTTPS-only mode, plain HTTP connections no longer supported.
 * [Mar 20th, 2018] Backend REST API is successfully running in AWS and publicly accessible with IP `18.220.101.130`
 * [Feb 26th, 2018] Decided not to use routing (sub-pages) for the Vue front-end.
 * [Feb 21st, 2018] Decided to use `org.json` library instead of Google's `gson` for JSON parsing.
