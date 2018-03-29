@@ -1,5 +1,9 @@
 # Praktikumiülesanded
 
+## Sprint Burndown Chart (29. märts)
+Ennustatud tunde kokku 1. ja 2. iteratsiooni vahel ~94.
+[[https://github.com/anddero/ajukraanid/blob/master/img/burndown.png|alt=Burndown]]
+
 ## Retrospektiiv (13. märts)
 
 ### STOP
