@@ -4,28 +4,54 @@
 
 Client (request):
 ```
-{"Action": "CreateGame"}
+{
+    "Action": "CreateGame"
+}
 ```
 Server (response):
 ```
-{"Action": "NewGame", "Code": 7488}
+{
+    "Action": "NewGame",
+    "Code": 7488
+}
 ```
 
 ## Join Existing Game
 
 Client (request):
 ```	
-{"Action": "JoinGame", "Code": 8712, "Name": "blabla"}
+{
+    "Action": "JoinGame",
+    "Code": 8712,
+    "Name": "blabla"
+}
 ```
 Server (FetchState response):
 ```
-{"Action": "FetchState", "State": "Lobby", "Data": ["Nils", "Emil", "Aivar", "Andero"]}
+{
+    "Action": "FetchState",
+    "State": "Lobby",
+    "Data": [
+        "Nils",
+        "Emil",
+        "Aivar",
+        "Andero"
+    ]
+}
 ```
 ```
-{"Action": "FetchState", "State": "Error", "Data": "Did not find such game with game code: 1574"}
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Did not find such game with game code: 1574"
+}
 ```
 ```
-{"Action": "FetchState", "State": "Error", "Data": "Such username is already taken."}
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Such username is already taken."
+}
 ```
 
 ## Fetch State
