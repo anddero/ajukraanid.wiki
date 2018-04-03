@@ -11,7 +11,7 @@ Client (request):
 Server (response):
 ```
 {
-    "Action": "NewGame",
+    "Action": "CreateGame",
     "Code": 7488
 }
 ```
