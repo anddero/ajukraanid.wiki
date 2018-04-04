@@ -1,6 +1,6 @@
 # JSON MESSAGE EXAMPLES
 
-## Start New Game
+## Create New Game
 
 Client (request):
 ```
@@ -43,7 +43,7 @@ Server (FetchState response):
 {
     "Action": "FetchState",
     "State": "Error",
-    "Data": "Did not find such game with game code: 1574"
+    "Data": "Did not find such game with game code: 8712"
 }
 ```
 ```
@@ -54,84 +54,182 @@ Server (FetchState response):
 }
 ```
 
+## Start Game:
+Client:
+```
+{
+    "Action": "StartGame",
+    "Code": 4623
+}
+```
+Server (FetchState response):
+```
+{
+    "Action": "FetchState",
+    "State": "Success",
+    "Data": "Game successfully started"
+}
+```
+
 ## Fetch State
 Periodic background process, queried by client once per second.
 
 Client (request):
 ```
-{"Action": "FetchState", "GameCode": 1234}
+{
+    "Action": "FetchState",
+    "GameCode": 1234
+}
 ```
 Server (response):
 ```
-{"Action": "FetchState", "State": "Success", "Data": <success message string>}
+{
+    "Action": "FetchState",
+    "State": "Success",
+    "Data": <success message string>
+}
 ```
 ```
-{"Action": "FetchState", "State": "Error", "Data": <error message string>}
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": <error message string>
+}
 ```
 ```
-{"Action": "FetchState", "State": <string>, "Data": <JSON object or any other type>}
+{
+    "Action": "FetchState",
+    "State": <string>,
+    "Data": <JSON object or any other type>
+}
 ```
 
 ## Submit Answer
 Player answers a question with a custom answer.
 
-Client:
+Client (request):
 ```
-{"Action": "SubmitAnswer", "Code": 1234, "Name": "Nils", "QuestionNumber": 6, "Answer": "blabla"}
+{
+    "Action": "SubmitAnswer",
+    "Code": 1234,
+    "Name": "Nils",
+    "QuestionNumber": 6,
+    "Answer": "blabla"
+}
 ```
-Server:
+Server (FetchState response):
 ```
-{"Action": "FetchState", "State": "Success", "Data": "Your answer was submitted."}
+{
+    "Action": "FetchState",
+    "State": "Success",
+    "Data": "Your answer was submitted."
+}
 ```
 
 ## Give Points:
 All players are grading answers to the previous question.
       
-Client:
+Client (request):
 ```
-{"Action": "GivePoints", "Code": 1734, "QuestionNumber": 1, "Name": "Nils", "Target": "Aivar"}
+{
+    "Action": "GivePoints",
+    "Code": 1734,
+    "QuestionNumber": 1,
+    "Name": "Nils",
+    "Target": "Aivar"
+}
 ```
-Server:
+Server (FetchState response):
 ```
-{"Action": "FetchState", "State": "Success", "Data": "Your points were given to Aivar"}
-```
-```
-{"Action": "FetchState", "State": "Error", "Data": "Question number does not match the current game's state"}
-```
-```
-{"Action": "FetchState", "State": "Error", "Data": "Can not give points, because you already gave points"}
+{
+    "Action": "FetchState",
+    "State": "Success",
+    "Data": "Your points were given to Aivar"
+}
 ```
 ```
-{"Action": "FetchState", "State": "Error", "Data": "You can not give points to yourself"}
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Question number does not match the current game's state"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Can not give points, because you already gave points"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "You can not give points to yourself"
+}
 ```
 
-## Score: (Players can see the game results)
+## GetPoints
+Players can see the game results.
 
-Client
+Client (request):
 ```
-{"Action":"GetPoints", "Code":1642}
+{
+    "Action": "GetPoints",
+    "Code": 1642
+}
 ```
-Server
+Server (FetchState response):
 ```
-{"Action":"FetchState","State":"Points","Data":[{"name":"Nils","points":0},{"name":"Emil","points":0}, {"name":"Aivar","points":0},{"name":"Andero","points":0}]}
+{
+    "Action": "FetchState",
+    "State": "Points",
+    "Data": [
+        {
+            "name": "Nils",
+            "points": 0
+        },
+        {
+            "name": "Emil",
+            "points": 0
+        },
+        {
+            "name": "Aivar",
+            "points": 0
+        },
+        {
+            "name": "Andero",
+            "points": 0
+        }
+    ]
+}
 ```
 
 ## Query Answer
 Get all the answers.
     
-Client:
+Client (request):
 ```
-{"Action":"GetAnswers", "Code":1152, "QuestionNumber":6}
+{
+    "Action": "GetAnswers",
+    "Code": 1152,
+    "QuestionNumber": 6
+}
 ```
-Server:
+Server (FetchState response):
 ```
-{"Action":"FetchState", "State":"GetAnswers", "Data":[{"answer":"ABC","name":"Andero"}, {"answer":"CDE","name":"Nils"}]}
+{
+    "Action": "FetchState",
+    "State": "GetAnswers",
+    "Data": [
+        {
+            "answer": "ABC",
+            "name": "Andero"
+        },
+        {
+            "answer": "CDE",
+            "name":"Nils"
+        }
+    ]
+}
 ```
-    
-## Begin Game:
-
-Client:
-```
-{"Action":"BeginGame", "Code":4623}
-```
-Server: Fetch State Response
