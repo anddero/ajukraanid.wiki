@@ -1,4 +1,4 @@
-# JSON MESSAGE EXAMPLES
+# JSON MESSAGES
 
 ## Create New Game
 
@@ -99,8 +99,47 @@ Server (response):
 ```
 {
     "Action": "FetchState",
-    "State": <string>,
-    "Data": <JSON object or any other type>
+    "State": "Answering",
+    "Data": "On a scale from squirrel to whale, how liberal is Russia?"
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Grading",
+    "Data": [
+        {
+            "answer": "ABC",
+            "name": "Andero"
+        },
+        {
+            "answer": "CDE",
+            "name":"Nils"
+        }
+    ]
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Points",
+    "Data": [
+        {
+            "name": "Nils",
+            "points": 0
+        },
+        {
+            "name": "Emil",
+            "points": 0
+        },
+        {
+            "name": "Aivar",
+            "points": 0
+        },
+        {
+            "name": "Andero",
+            "points": 0
+        }
+    ]
 }
 ```
 
@@ -169,7 +208,7 @@ Server (FetchState response):
 }
 ```
 
-## GetPoints
+## GetPoints (**DEPRECATED**)
 Players can see the game results.
 
 Client (request):
@@ -179,33 +218,9 @@ Client (request):
     "Code": 1642
 }
 ```
-Server (FetchState response):
-```
-{
-    "Action": "FetchState",
-    "State": "Points",
-    "Data": [
-        {
-            "name": "Nils",
-            "points": 0
-        },
-        {
-            "name": "Emil",
-            "points": 0
-        },
-        {
-            "name": "Aivar",
-            "points": 0
-        },
-        {
-            "name": "Andero",
-            "points": 0
-        }
-    ]
-}
-```
+Server (FetchState response): **See FetchState responses list above.**
 
-## Query Answer
+## GetAnswers (**DEPRECATED**)
 Get all the answers.
     
 Client (request):
@@ -216,20 +231,4 @@ Client (request):
     "QuestionNumber": 6
 }
 ```
-Server (FetchState response):
-```
-{
-    "Action": "FetchState",
-    "State": "GetAnswers",
-    "Data": [
-        {
-            "answer": "ABC",
-            "name": "Andero"
-        },
-        {
-            "answer": "CDE",
-            "name":"Nils"
-        }
-    ]
-}
-```
+Server (FetchState response): **See FetchState responses list above.**
