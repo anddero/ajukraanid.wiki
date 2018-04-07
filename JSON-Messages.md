@@ -231,16 +231,44 @@ Client (request):
     "Action": "SubmitAnswer",
     "Code": 1234,
     "Name": "Nils",
-    "QuestionNumber": 6,
     "Answer": "blabla"
 }
 ```
-Server (FetchState response):
+Server (FetchState success response):
 ```
 {
     "Action": "FetchState",
     "State": "Success",
     "Data": "Your answer was submitted."
+}
+```
+Server (FetchState error response):
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Did not find such game with game code: 1234"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Cannot submit an answer at this point"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Wrong username was given"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "You already answered the question"
 }
 ```
 
@@ -252,12 +280,11 @@ Client (request):
 {
     "Action": "GivePoints",
     "Code": 1734,
-    "QuestionNumber": 1,
     "Name": "Nils",
     "Target": "Aivar"
 }
 ```
-Server (FetchState response):
+Server (FetchState success response):
 ```
 {
     "Action": "FetchState",
@@ -265,11 +292,33 @@ Server (FetchState response):
     "Data": "Your points were given to Aivar"
 }
 ```
+Server (FetchState error response):
 ```
 {
     "Action": "FetchState",
     "State": "Error",
-    "Data": "Question number does not match the current game's state"
+    "Data": "Game with such id was not found"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Cannot give points at the current moment"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Wrong username was given"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "You cannot give points to yourself"
 }
 ```
 ```
@@ -279,11 +328,46 @@ Server (FetchState response):
     "Data": "Can not give points, because you already gave points"
 }
 ```
+
+## RemovePlayer
+Kick a player from the lobby.
+
+Client (request):
+```
+{
+    "Action": "RemovePlayer",
+    "Code": 1152,
+    "Name": "TheLegend27"
+}
+```
+Server (FetchState success response):
+```
+{
+    "Action": "FetchState",
+    "State": "Success",
+    "Data": "Player successfully removed: TheLegend27"
+}
+```
+Server (FetchState error response):
 ```
 {
     "Action": "FetchState",
     "State": "Error",
-    "Data": "You can not give points to yourself"
+    "Data": "Did not find such game with game code: 1152"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Cannot remove players at this point"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Invalid player name: TheLegend27"
 }
 ```
 
@@ -308,6 +392,18 @@ Client (request):
     "Action": "GetAnswers",
     "Code": 1152,
     "QuestionNumber": 6
+}
+```
+Server (FetchState response): **See FetchState responses list above.**
+
+## GetQuestion (**DEPRECATED**)
+Get the current question text.
+
+Client (request):
+```
+{
+    "Action": "GetQuestion",
+    "Code": 1152
 }
 ```
 Server (FetchState response): **See FetchState responses list above.**
