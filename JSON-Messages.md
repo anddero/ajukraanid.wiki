@@ -8,11 +8,20 @@ Client (request):
     "Action": "CreateGame"
 }
 ```
-Server (response):
+Server (FetchState success response):
 ```
 {
-    "Action": "CreateGame",
-    "Code": 7488
+    "Action": "FetchState",
+    "State": "Success",
+    "Data": "You have successfully created a new game"
+}
+```
+Server (FetchState error response):
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Too many active games, could not create a new instance"
 }
 ```
 
@@ -26,24 +35,34 @@ Client (request):
     "Name": "blabla"
 }
 ```
-Server (FetchState response):
+Server (FetchState success response):
 ```
 {
     "Action": "FetchState",
-    "State": "Lobby",
-    "Data": [
-        "Nils",
-        "Emil",
-        "Aivar",
-        "Andero"
-    ]
+    "State": "Success",
+    "Data": "You have successfully joined the game"
+}
+```
+Server (FetchState error response):
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Did not find such game with game code: 8712"
 }
 ```
 ```
 {
     "Action": "FetchState",
     "State": "Error",
-    "Data": "Did not find such game with game code: 8712"
+    "Data": "Cannot join the game at this point"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "The game is full: 8 players"
 }
 ```
 ```
