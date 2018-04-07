@@ -11,9 +11,8 @@ Client (request):
 Server (FetchState success response):
 ```
 {
-    "Action": "FetchState",
-    "State": "Success",
-    "Data": "You have successfully created a new game"
+    "Action": "CreateGame",
+    "Code": 1234
 }
 ```
 Server (FetchState error response):
@@ -74,19 +73,41 @@ Server (FetchState error response):
 ```
 
 ## Start Game:
-Client:
+Client (request):
 ```
 {
     "Action": "StartGame",
     "Code": 4623
 }
 ```
-Server (FetchState response):
+Server (FetchState success response):
 ```
 {
     "Action": "FetchState",
     "State": "Success",
     "Data": "Game successfully started"
+}
+```
+Server (FetchState error response):
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Was not able to start the game because such game was not found."
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Cannot start the game at this point"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Not enough players to start the game, need at least 2"
 }
 ```
 
@@ -100,65 +121,104 @@ Client (request):
     "GameCode": 1234
 }
 ```
-Server (response):
+Server (success response):
 ```
 {
     "Action": "FetchState",
     "State": "Success",
-    "Data": <success message string>
+    "Data": "Some success message"
+}
+```
+Server (error response):
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "No game found with game code: 1234"
 }
 ```
 ```
 {
     "Action": "FetchState",
     "State": "Error",
-    "Data": <error message string>
+    "Data": "The game with ID 1234 is in Error state"
 }
 ```
 ```
 {
     "Action": "FetchState",
-    "State": "Answering",
-    "Data": "On a scale from squirrel to whale, how liberal is Russia?"
+    "State": "Error",
+    "Data": "The game with ID 1234 is in an unrecognized state"
+}
 ```
+Server (Lobby response):
+```
+{
+    "Action": "FetchState",
+    "State": "Lobby",
+    "Data": [
+        "Nils",
+        "Andero",
+        "Aivar"
+    ]
+}
+```
+Server (Answering response):
+```
+{
+    "Action": "FetchState",
+    "State": "Answering",
+    "Data": "What time is it?"
+}
+```
+Server (Grading response):
 ```
 {
     "Action": "FetchState",
     "State": "Grading",
     "Data": [
         {
-            "answer": "ABC",
-            "name": "Andero"
+            "Name": "Nils",
+            "Answer": "dunno"
         },
         {
-            "answer": "CDE",
-            "name":"Nils"
+            "Name": "Andero",
+            "Answer": "it's Chico time"
+        },
+        {
+            "Name": "Aivar",
+            "Answer": null
         }
     ]
 }
 ```
+Server (Results response):
 ```
 {
     "Action": "FetchState",
-    "State": "Points",
+    "State": "Results",
     "Data": [
         {
-            "name": "Nils",
-            "points": 0
+            "Name": "Andero",
+            "Points": 0
         },
         {
-            "name": "Emil",
-            "points": 0
+            "Name": "Nils",
+            "Points": 100
         },
         {
-            "name": "Aivar",
-            "points": 0
-        },
-        {
-            "name": "Andero",
-            "points": 0
+            "Name": "Aivar",
+            "Points": 0
         }
     ]
+}
+```
+Server (Inactive response):
+```
+{
+    "Action": "FetchState",
+    "State": "Inactive",
+    "Data": null
 }
 ```
 
