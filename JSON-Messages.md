@@ -184,10 +184,6 @@ Server (Grading response):
         {
             "Name": "Andero",
             "Answer": "it's Chico time"
-        },
-        {
-            "Name": "Aivar",
-            "Answer": null
         }
     ]
 }
