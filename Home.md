@@ -1,6 +1,7 @@
 # Main Information
 
 ## News:
+* [Apr 7th, 2018] Extensive updates to JSON Messages documentation.
 * [Mar 27th, 2018] Full stack deployed for development (back on HTTP-only for less problems).
   * Frontend: http://dijkstra.cs.ttu.ee/~nilill/tarkvaratehnika/
   * Backend: http://18.220.101.130/
