@@ -2,10 +2,10 @@
 
 ## News:
 * [Apr 7th, 2018] Extensive updates to JSON Messages documentation.
-* [Mar 27th, 2018] Full stack deployed for development (back on HTTP-only for less problems).
+* [Mar 27th, 2018] Full stack deployed for development (back on **HTTP-only** for less problems).
   * Frontend: http://dijkstra.cs.ttu.ee/~nilill/tarkvaratehnika/
   * Backend: http://18.220.101.130/
-* [Mar 25th, 2018] Backend is on HTTPS-only mode, plain HTTP connections no longer supported.
+* [Mar 25th, 2018] ~~Backend is on HTTPS-only mode, plain HTTP connections no longer supported.~~
 * [Mar 20th, 2018] Backend REST API is successfully running in AWS and publicly accessible with IP `18.220.101.130`
 * [Feb 26th, 2018] Decided not to use routing (sub-pages) for the Vue front-end.
 * [Feb 21st, 2018] Decided to use `org.json` library instead of Google's `gson` for JSON parsing.
