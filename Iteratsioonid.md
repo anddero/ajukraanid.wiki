@@ -51,11 +51,34 @@ Kogu Java kood sai refaktoreeritud, järgides Clean Code printsiipe.
 
 Samuti said koodis esinevad konfigureeritavad parameetrid viidud välisesse konfiguratsioonifaili, s.t toodet ei pea re-buildima, et mõningaid mänguga seonduvaid parameetreid muuta, vaid piisab konfiguratsioonifaili sisu muutmisest.
 
+### "Guard" moodul
+Mänguloogika sai osaliselt eraldatud klassi `Guard`, mis kontrollib enne mänguseisu muudatust muudatuste tegemiseks vajalike tingimuste täidetust.
+
+### Korralik logimine
+Backendile on üles seatud korralik logimine `slf4j` abil ning ka Spring Boot poolt koostatud logid on suunatud läbi `slf4j`. Kõik logid kirjutatakse ühte faili, kasutades `debug`, `trace`, `warn` ja `error` tasemeid.
+
 ### Ühiktestid
 Mõningad Java klassid said ühiktestidega kaetud.
 
 ## Iga tiimiliikme eraldiseisvad panused
-....
+### Andero
+* AWS-i virtuaalmasina ülesseadmine
+* Dokumentatsiooni kirjutamine
+* Lõpliku andmebaasi projekteerimine
+* Andmebaasiga seonduva Java koodi realiseerimine
+* Java mänguloogika koodi refaktoreerimine, täiendamine, parandamine
+* Korralik logimine
+* `Guard` moodul
+
+### Nils
+* esimene asi
+* teine asi
+* ....
+
+### Aivar
+* esimene asi
+* teine asi
+* ...
 
 ## Missugused probleemid jäid lahendamata
 Ühiktestid ei kata täielikult Java koodi.
@@ -64,6 +87,7 @@ Mõningad Java klassid said ühiktestidega kaetud.
 ### Plaanijärgsed asjad
 * Veebiliidese disaini viimistlused, ilustused, animatsioonid.
 * Veebiliidese kaudu mängu küsimuste andmebaasi muutmise võimaldamine.
+* Mängijad saavad ise küsimusi luua mängu jaoks, kui tahavad, sel juhul ei valita andmebaasist suvaliselt.
 
 ### Kui jääb aega üle
 * Statistilised vidinad andmebaasi andmete kohta. Turuuuring statistiliste vidinate nõudluse suhtes.
