@@ -108,6 +108,7 @@ Mõningad Java klassid said ühiktestidega kaetud.
 * Veebiliidese kaudu mängu küsimuste andmebaasi muutmise võimaldamine.
 * Mängijad saavad ise küsimusi luua mängu jaoks, kui tahavad, sel juhul ei valita andmebaasist suvaliselt.
 * Mängija nimi ja mängu ID salvestakase brauseri local storagesse juhuks, kui brauser crashib, internet kaob ära või arvuti crashib. Siis on võimalik uuesti mänguga liituda (juhul kui mäng ikka veel käib).
+* Mobiiliversioon.
 
 ### Kui jääb aega üle
 * Statistilised vidinad andmebaasi andmete kohta. Turuuuring statistiliste vidinate nõudluse suhtes.
