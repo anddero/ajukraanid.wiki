@@ -58,10 +58,16 @@ Mõningad Java klassid said ühiktestidega kaetud.
 ....
 
 ## Missugused probleemid jäid lahendamata
-....
+Ühiktestid ei kata täielikult Java koodi.
 
 ## Mis on veel teha jäänud 3. iteratsiooniks
-....
+### Plaanijärgsed asjad
+* Veebiliidese disaini viimistlused, ilustused, animatsioonid.
+* Veebiliidese kaudu mängu küsimuste andmebaasi muutmise võimaldamine.
+
+### Kui jääb aega üle
+* Statistilised vidinad andmebaasi andmete kohta. Turuuuring statistiliste vidinate nõudluse suhtes.
+* Mängijad saavad pärast mängu lõppu hinnata olemasolevaid küsimusi ja võib-olla ka lisada küsimusi juurde.
 
 # Esialgne iteratsioonide plaan
 
