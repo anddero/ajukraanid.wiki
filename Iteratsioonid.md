@@ -5,7 +5,7 @@ Online meelelahutuslik peomäng, mis on eelkõige mõeldud mängimiseks ühes ru
 
 ## Kuidas toimub mängimine
 ### Eeldused mängimiseks
-Kõik osalejad kasutavad mängimiseks oma internetiühendusega seadet, milles olevat mängu seisu nad teistele mängijatele ei näita, kuid oleks vaja ka "host" seadet, suurema ekraaniga, mida kõik mängijad näevad.
+Kõik osalejad kasutavad mängimiseks oma internetiühendusega seadet, milles olevat mängu seisu nad teistele mängijatele ei näita. Oleks vaja ka ühte "host" seadet, suurema ekraaniga, mida kõik mängijad näevad. "Host" seade ei ole seostatud ühegi konkreetse mängijaga, vaid on mõeldud mängust ülevaate andmiseks kõigile osalejatele ning alguses ka mängu loomiseks ja alustamiseks.
 
 ### Mängu loomine
 "Host" seadmes luuakse uus mäng, saades vastu unikaalse neljanumbrilise mängukoodi, mille abil mängijad saavad mänguga ühineda.
@@ -26,6 +26,33 @@ Kui kõik on oma lemmiku valinud või valimiseks antud aeg on otsa saanud (~30 s
 Vahetulemust näidatakse umbes 10 sekundit ning seejärel algab mängimise protsess otsast peale järgmise küsimusega.
 
 Kui kõikide küsimustega on mäng läbi mängitud, näidatakse lõpptulemust ning mäng on läbi. Võitja on kõige rohkem punkte kogunud mängija.
+
+## Mida tegime pärast 1. iteratsiooni siiamaani
+
+### MVP (Minimal Viable Product)
+Toote põhifunktsionaalsus on täielikult valmis ja töötab.
+
+### Pilv
+Mängu server (backend) koos MySQL andmebaasiserveriga töötab AWS-i (Amazon Web Services) Ubuntu virtuaalmasinas.
+
+Veebiliides (frontend) on laetud üles TTÜ masinasse dijkstra.
+
+### ...
+
+### Refaktoreerimine
+Kogu Java kood sai refaktoreeritud, järgides Clean Code printsiipe.
+
+### Ühiktestid
+Mõningad Java klassid said ühiktestidega kaetud.
+
+## Iga tiimiliikme eraldiseisvad panused
+....
+
+## Missugused probleemid jäid lahendamata
+....
+
+## Mis on veel teha jäänud 3. iteratsiooniks
+....
 
 # Esialgne iteratsioonide plaan
 
