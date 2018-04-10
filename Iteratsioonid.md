@@ -29,7 +29,7 @@ Kui kõikide küsimustega on mäng läbi mängitud, näidatakse lõpptulemust ni
 
 ## Sprint Burndown Chart (10. aprill)
 Ennustatud tunde kokku 1. ja 2. iteratsiooni vahel ~94.
-[[https://github.com/anddero/ajukraanid/blob/master/img/SprintBurndownFinal.png|alt=Burndown]]
+[[https://github.com/anddero/ajukraanid/blob/master/img/SpringBurndownFinal.png|alt=Burndown]]
 
 ## Mida tegime pärast 1. iteratsiooni siiamaani
 
