@@ -34,7 +34,7 @@ Kui kõikide küsimustega on mäng läbi mängitud, näidatakse lõpptulemust ni
 * Kollane ja roheline - teljed, mis läbivad nullpunkti (0, 0).
 * Iga punkt graafikul tähistab x-telje järgi päeva algust (kell 00:00).
 * Eelviimane punkt: 10. aprill 00:00
-* Viimane punkt: 10. aprill 12:00 (kaitsmise aeg, tegima ka tööd täna)
+* Viimane punkt: 10. aprill 12:00 (kaitsmise aeg, tegime ka tööd täna)
 
 ### Graafik ise
 Ennustatud tunde kokku 1. ja 2. iteratsiooni vahel ~94.
@@ -93,9 +93,10 @@ Mõningad Java klassid said ühiktestidega kaetud.
 * Esialgne JSONi versioon(mis sai andero poolt refactorit)
 
 ### Aivar
-* esimene asi
-* teine asi
-* ...
+* Frontend mänguloogika.
+* Üleminek uuele Vue.js frontendi baasile.
+* Uuele frontendi baasile stiili tegemine.
+
 
 ## Missugused probleemid jäid lahendamata
 * Ühiktestid ei kata täielikult Java koodi.
@@ -106,6 +107,7 @@ Mõningad Java klassid said ühiktestidega kaetud.
 * Veebiliidese disaini viimistlused, ilustused, animatsioonid.
 * Veebiliidese kaudu mängu küsimuste andmebaasi muutmise võimaldamine.
 * Mängijad saavad ise küsimusi luua mängu jaoks, kui tahavad, sel juhul ei valita andmebaasist suvaliselt.
+* Mängija nimi ja mängu ID salvestakase brauseri local storagesse juhuks, kui brauser crashib, internet kaob ära või arvuti crashib. Siis on võimalik uuesti mänguga liituda (juhul kui mäng ikka veel käib).
 
 ### Kui jääb aega üle
 * Statistilised vidinad andmebaasi andmete kohta. Turuuuring statistiliste vidinate nõudluse suhtes.
@@ -147,7 +149,7 @@ Mängu lõpetamine.
 
 ## Iteratsioon III
 
-Aivar: Ilus disain, animatsioonid.
+Aivar: Ilus disain, animatsioonid, lisafunktsionaalsused frontendile (näiteks local storage).
 
 Nils, Andero: Veebiliides küsimuste andmebaasi redigeerimiseks.
 
