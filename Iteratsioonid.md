@@ -84,9 +84,9 @@ Mõningad Java klassid said ühiktestidega kaetud.
 * `Guard` moodul
 
 ### Nils
-* esimene asi
-* teine asi
-* ....
+* Backend mänguloogika
+* Täiesti uus Vue.js frontendi baas.
+* Esialgne JSONi versioon(mis sai andero poolt refactorit)
 
 ### Aivar
 * esimene asi
