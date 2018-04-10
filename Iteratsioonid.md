@@ -30,7 +30,14 @@ Kui kõikide küsimustega on mäng läbi mängitud, näidatakse lõpptulemust ni
 ## Mida tegime pärast 1. iteratsiooni siiamaani
 
 ### MVP (Minimal Viable Product)
-Toote põhifunktsionaalsus on täielikult valmis ja töötab.
+Toote põhifunktsionaalsus on täielikult valmis ja töötab, sh kasutajaliides, mänguloogika ja andmebaas.
+
+Lisatud funktsionaalsus (kasutajalood):
+* Mänguga ühinenute nimekirja vaatamine - ooteruumis on näha mänguga liitunud inimesi.
+* Mängijate eemaldamine ooteruumis - kui mänguga on liitunud keegi tundmatu näiteks, siis saab ta nö kickida.
+* Küsimustele vastamine - mängija saab esitada oma vastuse mängu poolt esitatud küsimusele.
+* Vastuste hindamine - mängija saab valida teiste osalejate vastuste seast oma lemmiku.
+* Tulemuste näitamine - mängija näeb mängijate edetabelit kõikide hetke punktiseisuga.
 
 ### Pilv
 Mängu server (backend) koos MySQL andmebaasiserveriga töötab AWS-i (Amazon Web Services) Ubuntu virtuaalmasinas.
@@ -41,6 +48,8 @@ Veebiliides (frontend) on laetud üles TTÜ masinasse dijkstra.
 
 ### Refaktoreerimine
 Kogu Java kood sai refaktoreeritud, järgides Clean Code printsiipe.
+
+Samuti said koodis esinevad konfigureeritavad parameetrid viidud välisesse konfiguratsioonifaili, s.t toodet ei pea re-buildima, et mõningaid mänguga seonduvaid parameetreid muuta, vaid piisab konfiguratsioonifaili sisu muutmisest.
 
 ### Ühiktestid
 Mõningad Java klassid said ühiktestidega kaetud.
