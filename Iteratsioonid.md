@@ -28,6 +28,15 @@ Vahetulemust näidatakse umbes 10 sekundit ning seejärel algab mängimise prots
 Kui kõikide küsimustega on mäng läbi mängitud, näidatakse lõpptulemust ning mäng on läbi. Võitja on kõige rohkem punkte kogunud mängija.
 
 ## Sprint Burndown Chart (10. aprill)
+### Kuidas graafikust aru saada
+* Punane - ideaalne lineaarne graafik.
+* Sinine - tegelik graafik.
+* Kollane ja roheline - teljed, mis läbivad nullpunkti (0, 0).
+* Iga punkt graafikul tähistab x-telje järgi päeva algust (kell 00:00).
+* Eelviimane punkt: 10. aprill 00:00
+* Viimane punkt: 10. aprill 12:00 (kaitsmise aeg, tegima ka tööd täna)
+
+### Graafik ise
 Ennustatud tunde kokku 1. ja 2. iteratsiooni vahel ~94.
 [[https://github.com/anddero/ajukraanid/blob/master/img/SpringBurndownFinal.png|alt=Burndown]]
 
