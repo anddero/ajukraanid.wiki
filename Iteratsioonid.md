@@ -57,18 +57,19 @@ Mängu server (backend) koos MySQL andmebaasiserveriga töötab AWS-i (Amazon We
 
 Veebiliides (frontend) on laetud üles TTÜ masinasse dijkstra.
 
-### ...
-
 ### Refaktoreerimine
 Kogu Java kood sai refaktoreeritud, järgides Clean Code printsiipe.
 
 Samuti said koodis esinevad konfigureeritavad parameetrid viidud välisesse konfiguratsioonifaili, s.t toodet ei pea re-buildima, et mõningaid mänguga seonduvaid parameetreid muuta, vaid piisab konfiguratsioonifaili sisu muutmisest.
 
-### "Guard" moodul
+### `Guard` moodul
 Mänguloogika sai osaliselt eraldatud klassi `Guard`, mis kontrollib enne mänguseisu muudatust muudatuste tegemiseks vajalike tingimuste täidetust.
 
 ### Korralik logimine
 Backendile on üles seatud korralik logimine `slf4j` abil ning ka Spring Boot poolt koostatud logid on suunatud läbi `slf4j`. Kõik logid kirjutatakse ühte faili, kasutades `debug`, `trace`, `warn` ja `error` tasemeid.
+
+### Mängude arhiveerimine
+Kõik mänguseansid aeguvad teatud aja jooksul, mis on konfiguratsioonifailis kirjas. Aegunud mängude unikaalseid koode saab taaskasutada, seega enam ei saa kunagi jagatavad aktiivsed koodid otsa.
 
 ### Ühiktestid
 Mõningad Java klassid said ühiktestidega kaetud.
@@ -82,6 +83,9 @@ Mõningad Java klassid said ühiktestidega kaetud.
 * Java mänguloogika koodi refaktoreerimine, täiendamine, parandamine
 * Korralik logimine
 * `Guard` moodul
+* Mängude arhiveerimine
+* Ühiktestid
+* SSL-i peale seadistamine
 
 ### Nils
 * Backend mänguloogika
@@ -94,7 +98,8 @@ Mõningad Java klassid said ühiktestidega kaetud.
 * ...
 
 ## Missugused probleemid jäid lahendamata
-Ühiktestid ei kata täielikult Java koodi.
+* Ühiktestid ei kata täielikult Java koodi.
+* Turvalist ühendust ei kasutata (HTTPS), vaid kogu stack on plain HTTP peal.
 
 ## Mis on veel teha jäänud 3. iteratsiooniks
 ### Plaanijärgsed asjad
