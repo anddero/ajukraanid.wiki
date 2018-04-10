@@ -27,6 +27,10 @@ Vahetulemust näidatakse umbes 10 sekundit ning seejärel algab mängimise prots
 
 Kui kõikide küsimustega on mäng läbi mängitud, näidatakse lõpptulemust ning mäng on läbi. Võitja on kõige rohkem punkte kogunud mängija.
 
+## Sprint Burndown Chart (10. aprill)
+Ennustatud tunde kokku 1. ja 2. iteratsiooni vahel ~94.
+[[https://github.com/anddero/ajukraanid/blob/master/img/SprintBurndownFinal.png|alt=Burndown]]
+
 ## Mida tegime pärast 1. iteratsiooni siiamaani
 
 ### MVP (Minimal Viable Product)
