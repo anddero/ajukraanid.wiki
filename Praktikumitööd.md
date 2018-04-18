@@ -1,5 +1,8 @@
 # Praktikumiülesanded
 
+## Gradle Task (18. aprill)
+Loodud projekti jaoks Gradle task nimega `backupFatJar`, mis on ka *dependency* taskile `assemble`. Seega iga kord, kui tehakse `gradle build` või `gradle assemble`, siis enne uue .jar-faili ehitamist luuakse tagavarakoopia eelmisest eraldi kausta koos ajatempliga.
+
 ## Mida saaks automatiseerida (18. aprill)
 * Frontendi automaatne üleslaadimine testkeskkonda (AWS) pärast buildimist.
 * Enne frontendi üleslaadimist endistest failidest backupi loomine (.tar archive).
