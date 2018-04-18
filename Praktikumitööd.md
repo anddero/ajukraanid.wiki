@@ -1,5 +1,11 @@
 # Praktikumiülesanded
 
+## Mida saaks automatiseerida (18. aprill)
+* Frontendi automaatne üleslaadimine testkeskkonda (AWS) pärast buildimist.
+* Enne frontendi üleslaadimist endistest failidest backupi loomine (.tar archive).
+* Backendi automaatne üleslaadimine testkeskkonda ning eelmisest versioonist backupi loomine.
+* Integratsioonitestide jooksutamine Jenkinsis automaatselt pärast uue buildi loomist (pidevkooste).
+
 ## Sprint Burndown Chart (29. märts)
 Ennustatud tunde kokku 1. ja 2. iteratsiooni vahel ~94.
 [[https://github.com/anddero/ajukraanid/blob/master/img/burndown.png|alt=Burndown]]
