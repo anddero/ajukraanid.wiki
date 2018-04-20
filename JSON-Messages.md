@@ -387,3 +387,12 @@ Server (success response):
         "Andero"
     ]
 }
+```
+Server (FetchState error response):
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Game with such id was not found"
+}
+```
