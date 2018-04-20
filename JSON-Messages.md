@@ -367,39 +367,23 @@ Server (FetchState error response):
 }
 ```
 
-## GetPoints (**DEPRECATED**)
-Players can see the game results.
+## GetPlayers
+Get the list of players in a specific game.
 
 Client (request):
 ```
 {
-    "Action": "GetPoints",
-    "Code": 1642
-}
-```
-Server (FetchState response): **See FetchState responses list above.**
-
-## GetAnswers (**DEPRECATED**)
-Get all the answers.
-    
-Client (request):
-```
-{
-    "Action": "GetAnswers",
-    "Code": 1152,
-    "QuestionNumber": 6
-}
-```
-Server (FetchState response): **See FetchState responses list above.**
-
-## GetQuestion (**DEPRECATED**)
-Get the current question text.
-
-Client (request):
-```
-{
-    "Action": "GetQuestion",
+    "Action": "GetPlayers",
     "Code": 1152
 }
 ```
-Server (FetchState response): **See FetchState responses list above.**
+Server (success response):
+```
+{
+    "Action": "GetPlayers",
+    "Players": [
+        "Nils",
+        "Aivar",
+        "Andero"
+    ]
+}
