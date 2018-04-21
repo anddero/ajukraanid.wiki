@@ -1,5 +1,27 @@
 # Praktikumiülesanded
 
+## Teine retrospektiiv (21. aprill)
+
+### STOP
+* Ei täitnud kõiki ülesandeid: üksustestid ja HTTPS.
+
+### LESS
+* Halb ajaline jaotus. Peaks tegema jooksvalt kogu aeg midagi natuke, mitte suurte pausidega suuri asju.
+* Palju rõhku on pandud disainile ja välimusele, vähem funktsionaalsusele.
+
+### MORE
+* Peaks rohkem kokku saama ja läbi arutama.
+* Wikipedia on korrastatud ja dokumentatsioon normaalne. Seda võiks sellisena hoida.
+* Tegeleme pidevalt kogu stackiga, mitte ainult mingi kindla kihiga sellest.
+* Backend sai korralikult refaktoreeritud, teeme refaktoreerimisi pidevalt ja tihedamini.
+
+## KEEP
+* Kogu stack sai ilusti üles laetud pilve.
+
+### START
+* Aega pole, peame alustama aja leidmist.
+* Pole kuskile üles laadida kogu projekti (serverit, kuhu kõik saaks ligi veebiliidese testimiseks). Peame selle leidma.
+
 ## Gradle Task (18. aprill)
 Loodud projekti jaoks Gradle task nimega `backupFatJar`, mis on ka *dependency* taskile `assemble`. Seega iga kord, kui tehakse `gradle build` või `gradle assemble`, siis enne uue .jar-faili ehitamist luuakse tagavarakoopia eelmisest eraldi kausta koos ajatempliga.
 
