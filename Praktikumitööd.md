@@ -20,6 +20,10 @@
 
 ### START
 * Aega pole, peame aega otsima.
+* Ühiskasutatava testkeskkonna võiks üles seada, eraldiseisvalt toodangukeskkonnast.
+* Pidevkooste testid ja piirangud GitHubis luua.
+* Integratsiooni- ja regressioonitestid.
+* Mock testid.
 
 ## Gradle Task (18. aprill)
 Loodud projekti jaoks Gradle task nimega `backupFatJar`, mis on ka *dependency* taskile `assemble`. Seega iga kord, kui tehakse `gradle build` või `gradle assemble`, siis enne uue .jar-faili ehitamist luuakse tagavarakoopia eelmisest eraldi kausta koos ajatempliga.
