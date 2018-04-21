@@ -19,8 +19,7 @@
 * Kogu stack sai ilusti üles laetud pilve.
 
 ### START
-* Aega pole, peame alustama aja leidmist.
-* Pole kuskile üles laadida kogu projekti (serverit, kuhu kõik saaks ligi veebiliidese testimiseks). Peame selle leidma.
+* Aega pole, peame aega otsima.
 
 ## Gradle Task (18. aprill)
 Loodud projekti jaoks Gradle task nimega `backupFatJar`, mis on ka *dependency* taskile `assemble`. Seega iga kord, kui tehakse `gradle build` või `gradle assemble`, siis enne uue .jar-faili ehitamist luuakse tagavarakoopia eelmisest eraldi kausta koos ajatempliga.
