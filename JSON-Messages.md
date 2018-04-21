@@ -168,7 +168,10 @@ Server (Answering response):
 {
     "Action": "FetchState",
     "State": "Answering",
-    "Data": "What time is it?"
+    "Data": {
+        "Question": "What time is it?",
+        "TimeLeft": 13
+    }
 }
 ```
 Server (Grading response):
@@ -176,16 +179,18 @@ Server (Grading response):
 {
     "Action": "FetchState",
     "State": "Grading",
-    "Data": [
-        {
-            "Name": "Nils",
-            "Answer": "dunno"
-        },
-        {
-            "Name": "Andero",
-            "Answer": "it's Chico time"
-        }
-    ]
+    "Data": {
+        "TimeLeft: 11,
+        "Answers": [
+            {
+                "Name": "Nils",
+                "Answer": "dunno"
+            },
+            {
+                "Name": "Andero",
+                "Answer": "it's Chico time"
+            }
+        ]
 }
 ```
 Server (Results response):
@@ -193,20 +198,22 @@ Server (Results response):
 {
     "Action": "FetchState",
     "State": "Results",
-    "Data": [
-        {
-            "Name": "Andero",
-            "Points": 0
-        },
-        {
-            "Name": "Nils",
-            "Points": 100
-        },
-        {
-            "Name": "Aivar",
-            "Points": 0
-        }
-    ]
+    "Data":
+        "TimeLeft: 13,
+        "Scores": [
+            {
+                "Name": "Andero",
+                "Points": 0
+            },
+            {
+                "Name": "Nils",
+                "Points": 100
+            },
+            {
+                "Name": "Aivar",
+                "Points": 0
+            }
+        ]
 }
 ```
 Server (Inactive response):
