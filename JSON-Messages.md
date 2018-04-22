@@ -118,7 +118,7 @@ Client (request):
 ```
 {
     "Action": "FetchState",
-    "GameCode": 1234
+    "Code": 1234
 }
 ```
 Server (success response):
