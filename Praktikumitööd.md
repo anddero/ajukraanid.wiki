@@ -1,5 +1,49 @@
 # Praktikumiülesanded
 
+## Rakenduse turvatest (24. aprill)
+### SQL Injection
+Meil kõik päringud andmebaasist on POST requesti JSON sisu järgi, seega tegime niimoodi.
+
+1. Tegime uue mängu.
+```
+{
+	"Action": "CreateGame"
+}
+```
+Saime mängu koodiks: 2210.
+
+2. Proovisime ühineda mänguga sellise nimega, kus on sees SQL Injection.
+```
+{
+	"Action": "JoinGame",
+	"Code": 2201,
+	"Name": "nimi' or '1'='1"
+}
+```
+Seda päringut esimest korda saates ühineb sellise nimega mängija mänguga.
+
+Teist korda saates ütleb backend, et ei saa ühineda, sest sellise nimega mängija juba eksisteerib.
+
+3. Tegime päringu mängijate nimekirja järele.
+```
+{
+    "Action": "GetPlayers",
+    "Code": 2201
+}
+```
+Ning saime vastuseks:
+```
+{"Action":"GetPlayers","Players":["nimi' or '1'='1"]}
+```
+
+Seega SQL Injectionit teha ei saa. Spring Boot kaitseb selle vastu automaatselt, kuna meil erilisi käsitsi kirjutatud päringuid ei ole.
+
+### Teistele kasutajatele ligipääs
+Meil saab igaüks võltsida päringuid teiste mängijate eest, sest päringus on alati kaasa mängija nimi ning see on ainus viis, kuidas backend autoriseerib päringu. Turvalisus selle vastu tuleb 3. iteratsiooniks. Loodetavasti.
+
+### Muud turvariskid
+Meil ei ole rohkem turvariske, backendis on `Guard` moodulis need eelmiseks iteratsiooniks juba kõrvaldatud.
+
 ## Teine retrospektiiv (21. aprill)
 
 ### STOP
