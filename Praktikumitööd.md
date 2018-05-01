@@ -1,5 +1,36 @@
 # Praktikumiülesanded
 
+## Kasutajakogemuse test (A/B testi alternatiiv) (01. mai)
+Lasime oma sõpradel ja tuttavatel mängida mängu ning olla nii hosti rollis kui ka mängija rollis. Mängu ajal ja peale mängu andsid sõbrad/tuttavad oma arvamuse mängu kohta: mis oli hästi, mis oli halvasti.
+
+Hästi:
+* Mäng on hea.
+* Mäng on kiire.
+* Mäng on kergesti arusaadav.
+* Mäng on ilusate värvidega ja atraktiivne.
+* Mäng on naljakas.
+* Küsimused on naljakad, lihtsad ja kõigile arusaadavad.
+* Mäng on sõbraliku välimusega.
+* Lõbus seltskonnamäng.
+* Huvitav taust.
+* Huvitav mängustiil.
+
+Halvasti:
+* Küsimuse fondi suurus on liiga väike. Raske on seda kaugelt näha.
+* Küsimus on ainult hosti vaates. Juhul, kui seda on hosti telekast/arvutist/projekteeringust halvasti näha, siis on raske mängida.
+* Puudub info mängu lõppemise kohta. Osa mängijaid jäi ootama neljandat küsimust, osa arvas, et mäng läks katki.
+* Lõpuvaates puudub link menüü peale, et saaks mängu uuesti mängida.
+* Kui juhuslikult tuli kaks korda järjest sama küsimus, siis mängijad olid segaduses. Et kas küsimused ei vahetu või kas mäng on katki.
+* Disaini annab parandada.
+* Mäng on pigem tehniline kui tunnetuslik (kommentaar punktisumma tulpdiagrammidena kujutamise kohta).
+* Kirjavead.
+* Kohati segane.
+* Vähe arendatud.
+* Hosti vaates on taimer vasakul üleval nurgas, kuigi samas vaates on see ka lehe keskel olemas. Et topelt.
+* Host võiks saada ise koostada küsimusi.
+* Nupule vajutades tekib "border".
+* Valikute kohal hiirt liigutades need suurenevad ühtlaselt. Valikute kahanemine võiks ka olla ühtlane.
+
 ## Rakenduse turvatest (24. aprill)
 ### SQL Injection
 Meil kõik päringud andmebaasist on POST requesti JSON sisu järgi, seega tegime niimoodi.
