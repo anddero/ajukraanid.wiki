@@ -1,5 +1,14 @@
 # Praktikumiülesanded
 
+## Diagrammid (8. mai)
+Põhiobjekti "mäng" olekudiagramm (inglise keeles).
+
+[[https://github.com/anddero/ajukraanid/blob/master/img/Game State Diagram.PNG|alt=Game State Diagram]]
+
+Tegutsejate tegevusdiagramm.
+
+[[https://github.com/anddero/ajukraanid/blob/master/img/Tegevusdiagramm.png|alt=Tegevusdiagramm]]
+
 ## Kasutajakogemuse test (A/B testi alternatiiv) (01. mai)
 Lasime oma sõpradel ja tuttavatel mängida mängu ning olla nii hosti rollis kui ka mängija rollis. Mängu ajal ja peale mängu andsid sõbrad/tuttavad oma arvamuse mängu kohta: mis oli hästi, mis oli halvasti.
 
