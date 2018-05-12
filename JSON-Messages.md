@@ -404,10 +404,13 @@ Server (FetchState error response):
 }
 ```
 
-## Questions
+# Question Management
 Update, delete and add questions to the database.
 
-Client (request): Add a new question to the database.
+## Add Question
+Add a new question to the database.
+
+Client (request):
 ```
 {
     "Action": "AddQuestion",
@@ -415,13 +418,54 @@ Client (request): Add a new question to the database.
 }
 ```
 
-Client (request): Delete an existing question from the database.
+Server (FetchState success response):
+```
+{
+    "Action": "FetchState",
+    "State": "Success",
+    "Data": "Question successfully added"
+}
+```
+
+Server (FetchState error response):
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "A question with the same text already exists"
+}
+```
+
+## Delete Question
+Delete an existing question from the database.
+
+Client (request):
 ```
 {
     "Action": "DeleteQuestion",
     "Id": 123
 }
 ```
+
+Server (FetchState success response):
+```
+{
+    "Action": "FetchState",
+    "State": "Success",
+    "Data": "Question successfully deleted"
+}
+```
+
+Server (FetchState error response):
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Question with id 123 does not exist"
+}
+```
+
+## Update Question
 
 Client (request): Update an existing question in the database.
 ```
@@ -432,9 +476,54 @@ Client (request): Update an existing question in the database.
 }
 ```
 
-Client (request): View all questions in the database.
+Server (FetchState success response):
+```
+{
+    "Action": "FetchState",
+    "State": "Success",
+    "Data": "Question successfully updated"
+}
+```
+
+Server (FetchState error response):
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Question with id 123 does not exist"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Cannot update to the given text, a question with the given text already exists"
+}
+```
+
+## Get Questions
+View all questions in the database.
+
+Client (request):
 ```
 {
     "Action": "GetQuestions"
+}
+```
+
+Server (success response):
+```
+{
+    "Action": "GetQuestions",
+    "Questions": [
+        {
+            "Id": 1,
+            "Text": "A question?"
+        },
+        {
+            "Id": 3,
+            "Text": "Another question?"
+        }
+    ]
 }
 ```
