@@ -405,32 +405,36 @@ Server (FetchState error response):
 ```
 
 ## Questions
-Update delete questions from database
+Update, delete and add questions to the database.
 
-Client (request): Put new viale question to database
+Client (request): Add a new question to the database.
 ```
-HTTP request method: POST
 {
-    "Action": 'CreateQuestion',
-    "Data": "Is this the new game question",
-
+    "Action": "AddQuestion",
+    "Text": "Is this the new game question?"
 }
 ```
-Client (request): Delete question from database
-```
-HTTP request method: DELETE
-{
 
-    "Action": 'DeleteQuestion',
-    "Data": "QuestionText"
+Client (request): Delete an existing question from the database.
+```
+{
+    "Action": "DeleteQuestion",
+    "Id": 123
 }
 ```
-Client (request): update question from database
+
+Client (request): Update an existing question in the database.
 ```
-HTTP request method: PUT
 {
-    "Action": 'UpdateQuestion',
-    "OldText": 'this.oldQuestion',
-    "NewText": 'this.newQuestion'
+    "Action": "UpdateQuestion",
+    "Id": 123,
+    "Text": "Is this a new text?"
+}
+```
+
+Client (request): View all questions in the database.
+```
+{
+    "Action": "GetQuestions"
 }
 ```
