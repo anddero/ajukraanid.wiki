@@ -403,3 +403,34 @@ Server (FetchState error response):
     "Data": "Game with such id was not found"
 }
 ```
+
+## Questions
+Update delete questions from database
+
+Client (request): Put new viale question to database
+```
+HTTP request method: POST
+{
+    "Action": 'CreateQuestion',
+    "Data": "Is this the new game question",
+
+}
+```
+Client (request): Delete question from database
+```
+HTTP request method: DELETE
+{
+
+    "Action": 'DeleteQuestion',
+    "Data": "QuestionText"
+}
+```
+Client (request): update question from database
+```
+HTTP request method: PUT
+{
+    "Action": 'UpdateQuestion',
+    "OldText": 'this.oldQuestion',
+    "NewText": 'this.newQuestion'
+}
+```
