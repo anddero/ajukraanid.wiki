@@ -12,7 +12,8 @@ Server (FetchState success response):
 ```
 {
     "Action": "CreateGame",
-    "Code": 1234
+    "Code": 1234,
+    "Token": "tio-Q_fNx3-ifcX0mhQ7JExnTwYAnLL4HEl-2kjLnqGNFAiP4GDw2KkTU9PiYLDR_vd0KQC7TBgxi6Eh-mcP_g=="
 }
 ```
 Server (FetchState error response):
@@ -39,7 +40,8 @@ Server (FetchState success response):
 {
     "Action": "FetchState",
     "State": "Success",
-    "Data": "You have successfully joined the game"
+    "Data": "You have successfully joined the game",
+    "Token": "cHFvd2lldWZoc2pkdXdrZWlyanN1ZGhleXJqcXdldWR5ZWhqc2Fpc2RoYXNkMTIwOTcvLQ=="
 }
 ```
 Server (FetchState error response):
@@ -77,7 +79,8 @@ Client (request):
 ```
 {
     "Action": "StartGame",
-    "Code": 4623
+    "Code": 4623,
+    "Token": "tio-Q_fNx3-ifcX0mhQ7JExnTwYAnLL4HEl-2kjLnqGNFAiP4GDw2KkTU9PiYLDR_vd0KQC7TBgxi6Eh-mcP_g=="
 }
 ```
 Server (FetchState success response):
@@ -110,6 +113,13 @@ Server (FetchState error response):
     "Data": "Not enough players to start the game, need at least 2"
 }
 ```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Invalid token"
+}
+```
 
 ## Fetch State
 Periodic background process, queried by client once per second.
@@ -118,7 +128,8 @@ Client (request):
 ```
 {
     "Action": "FetchState",
-    "Code": 1234
+    "Code": 1234,
+    "Token": "tio-Q_fNx3-ifcX0mhQ7JExnTwYAnLL4HEl-2kjLnqGNFAiP4GDw2KkTU9PiYLDR_vd0KQC7TBgxi6Eh-mcP_g=="
 }
 ```
 Server (success response):
@@ -149,6 +160,13 @@ Server (error response):
     "Action": "FetchState",
     "State": "Error",
     "Data": "The game with ID 1234 is in an unrecognized state"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Invalid token"
 }
 ```
 Server (Lobby response):
@@ -234,7 +252,8 @@ Client (request):
     "Action": "SubmitAnswer",
     "Code": 1234,
     "Name": "Nils",
-    "Answer": "blabla"
+    "Answer": "blabla",
+    "Token": "cHFvd2lldWZoc2pkdXdrZWlyanN1ZGhleXJqcXdldWR5ZWhqc2Fpc2RoYXNkMTIwOTcvLQ=="
 }
 ```
 Server (FetchState success response):
@@ -274,6 +293,13 @@ Server (FetchState error response):
     "Data": "You already answered the question"
 }
 ```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Invalid token"
+}
+```
 
 ## Give Points:
 All players are grading answers to the previous question.
@@ -284,7 +310,8 @@ Client (request):
     "Action": "GivePoints",
     "Code": 1734,
     "Name": "Nils",
-    "Target": "Aivar"
+    "Target": "Aivar",
+    "Token": "cHFvd2lldWZoc2pkdXdrZWlyanN1ZGhleXJqcXdldWR5ZWhqc2Fpc2RoYXNkMTIwOTcvLQ=="
 }
 ```
 Server (FetchState success response):
@@ -331,6 +358,13 @@ Server (FetchState error response):
     "Data": "Can not give points, because you already gave points"
 }
 ```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Invalid token"
+}
+```
 
 ## RemovePlayer
 Kick a player from the lobby.
@@ -340,7 +374,8 @@ Client (request):
 {
     "Action": "RemovePlayer",
     "Code": 1152,
-    "Name": "TheLegend27"
+    "Name": "TheLegend27",
+    "Token": "tio-Q_fNx3-ifcX0mhQ7JExnTwYAnLL4HEl-2kjLnqGNFAiP4GDw2KkTU9PiYLDR_vd0KQC7TBgxi6Eh-mcP_g=="
 }
 ```
 Server (FetchState success response):
@@ -373,6 +408,13 @@ Server (FetchState error response):
     "Data": "Invalid player name: TheLegend27"
 }
 ```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Invalid token"
+}
+```
 
 ## GetPlayers
 Get the list of players in a specific game.
@@ -381,7 +423,8 @@ Client (request):
 ```
 {
     "Action": "GetPlayers",
-    "Code": 1152
+    "Code": 1152,
+    "Token": "tio-Q_fNx3-ifcX0mhQ7JExnTwYAnLL4HEl-2kjLnqGNFAiP4GDw2KkTU9PiYLDR_vd0KQC7TBgxi6Eh-mcP_g=="
 }
 ```
 Server (success response):
@@ -401,6 +444,13 @@ Server (FetchState error response):
     "Action": "FetchState",
     "State": "Error",
     "Data": "Game with such id was not found"
+}
+```
+```
+{
+    "Action": "FetchState",
+    "State": "Error",
+    "Data": "Invalid token"
 }
 ```
 
