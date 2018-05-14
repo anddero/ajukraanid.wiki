@@ -11,6 +11,7 @@
 
 ### Graafik ise
 Ülesandeid kokku 2. ja 3. iteratsiooni vahel: 29.
+
 [[https://github.com/anddero/ajukraanid/blob/master/img/Burndown3.png|alt=Burndown]]
 
 ## Diagrammid
@@ -29,14 +30,17 @@ Kuidas aru saada:
 * Valgega on tähistatud objektid, mis on andmebaasi administreerimise alamsüsteemi realiseerimiseks ning pole otseselt seotud mängimise etapiga.
   - **plain_questions** - küsimuste andmebaas, mida saab läbi administraatori paneeli muuta ja uuendada
   - **application_users** - administraatorite poolt käsitsi registreeritud kasutajad, kes pääsevad ligi administraatori paneelile
+
 [[https://github.com/anddero/ajukraanid/blob/master/img/Database.png|alt=Database]]
 
 ### Mängu kui põhiobjekti olekudiagramm
 Diagramm näitab, missugustes olekutes saab mäng olla ning missugused (automatiseeritud või manuaalsed) protsessid olekumuutuseid põhjustavad.
+
 [[https://github.com/anddero/ajukraanid/blob/master/img/Game%20State%20Diagram.PNG|alt=GameStateDiagram]]
 
 ### Tegevusdiagramm
 Diagramm näitab, missugused tegutsejad on seotud rakendusega (8. mai 2018 seisuga) ning missuguseid tegevusi nad teha saavad.
+
 [[https://github.com/anddero/ajukraanid/blob/master/img/Tegevusdiagramm.png|alt=Tegevusdiagramm]]
 
 ## Tagasiside küsitluse kokkuvõte
