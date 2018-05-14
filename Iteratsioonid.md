@@ -34,6 +34,7 @@ Positiivne:
 5) Väga dimm disain, küsimused ja vastused jooksid sujuvalt ja kõik oli arusaadav.
 6) Nupud muutuvad sujuvalt suureks.
 7) Esileht on päris stiilne.
+8) Taust ja disain mulle meeldib, väga päikeseline ja positiivne.
 
 Negatiivne:
 1) Vastajad võiks küsimusi näha oma aknas.
