@@ -24,6 +24,30 @@ Prooviti pommitada backendi igasuguste huvitavate mängijate nimedega:
 
 Kõiki neid kuvas frontend ilusti ja normaalselt, ilma kahju tekitamata.
 
+Mainitakse tihti, et see on nagu mingi mäng Jackboxist. Mõeldakse selle all mängu Quiplash, millest originaalselt sai selle mängu idee.
+
+Positiivne:
+1) Tore seltskonnamäng.
+2) Naljakad küsimused.
+3) Värvid on head ja disain kah.
+4) Lihtne.
+5) Väga dimm disain, küsimused ja vastused jooksid sujuvalt ja kõik oli arusaadav.
+
+Negatiivne:
+1) Vastajad võiks küsimusi näha oma aknas.
+2) Lühike.
+3) Segadus hosti tähtsuse osas.
+4) Küsimus võiks olla esiletulevam.
+5) Aeglase netiga laeb pilte kaua
+6) Admin paneeli kirja on all raske näha
+7) Valge valgel taustal
+8) Start Game nupp ei tööta
+9) Kui uuesti lehekülg laadida, siis redirectitakse kohe vanasse mänguseanssi.
+
+Ettepanekud:
+1) Kui mäng on loodud või mänguga ühinetud, võiks saada tagasi esialgsesse vaatesse ka minna ning seega lahti ühendada ennast olemasolevast mänguseansist.
+2) 
+
 ## Mida tegime siiamaani 2. ja 3. iteratsiooni vahel (suuremad ülesanded)
 
 ### Mobiilivaade
