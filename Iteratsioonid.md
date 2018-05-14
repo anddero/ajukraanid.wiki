@@ -32,6 +32,7 @@ Positiivne:
 3) Värvid on head ja disain kah.
 4) Lihtne.
 5) Väga dimm disain, küsimused ja vastused jooksid sujuvalt ja kõik oli arusaadav.
+6) Nupud muutuvad sujuvalt suureks.
 
 Negatiivne:
 1) Vastajad võiks küsimusi näha oma aknas.
@@ -43,6 +44,7 @@ Negatiivne:
 7) Valge valgel taustal
 8) Start Game nupp ei tööta
 9) Kui uuesti lehekülg laadida, siis redirectitakse kohe vanasse mänguseanssi.
+10) Nupud võiks ka sujuvalt väikeseks tagasi muutuda.
 
 Ettepanekud:
 1) Kui mäng on loodud või mänguga ühinetud, võiks saada tagasi esialgsesse vaatesse ka minna ning seega lahti ühendada ennast olemasolevast mänguseansist.
