@@ -46,7 +46,7 @@ Negatiivne:
 
 Ettepanekud:
 1) Kui mäng on loodud või mänguga ühinetud, võiks saada tagasi esialgsesse vaatesse ka minna ning seega lahti ühendada ennast olemasolevast mänguseansist.
-2) 
+2) Võiks olla mingi juhend, kuidas äppi kasutada, lühidalt.
 
 ## Mida tegime siiamaani 2. ja 3. iteratsiooni vahel (suuremad ülesanded)
 
