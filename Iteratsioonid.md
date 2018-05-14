@@ -1,3 +1,69 @@
+# 3. iteratsiooni aruanne
+
+## Sprint Burndown Chart (15. mai)
+### Kuidas graafikust aru saada
+* Punane - ideaalne lineaarne graafik.
+* Sinine - tegelik graafik.
+* Kollane ja roheline - teljed, mis läbivad nullpunkti (1, 0).
+* Iga punkt graafikul tähistab x-telje järgi päeva algust (kell 00:00).
+* Eelviimane punkt: 14. mai 00:00
+* Viimane punkt: 15. mai 12:00 (kaitsmise aeg, tegime ka tööd täna)
+
+### Graafik ise
+Ülesandeid kokku 2. ja 3. iteratsiooni vahel: 29.
+[[https://github.com/anddero/ajukraanid/blob/master/img/Burndown3.png|alt=Burndown]]
+
+## Mida tegime siiamaani 2. ja 3. iteratsiooni vahel (suuremad ülesanded)
+
+### Mobiilivaade
+
+Nüüd on võimalik mängu mängida ka mobiiliga.
+
+### Punktid graafikuna
+
+Tulemusi näidatakse mängu jooksul nüüd mitte aind numbritena, vaid ka graafikuna.
+Lisaks näidatakse kogu mängu koondseisu, mitte ainult viimase roundi seisu.
+
+### Countdown
+
+Mängijad näevad nüüd, kui palju aega on mingi tegevuse jaoks jäänud. Jookseb taimer sekunditega.
+
+### Administraatori paneel
+
+Mängu administraatoritel on võimalik sisse logida ning küsimuste andmebaasi muuta.
+
+### Häkkerite kaitse
+
+Iga mängijaga ning ka mängu host masinaga on seotud unikaalne *token*, mille abil autoriseeritakse kõik päringud võltsimise kaitseks.
+
+### Kõvasti rohkem dokumentatsiooni
+
+Dokumentatsiooni on ohtralt juurde tekitatud.
+
+## Iga tiimiliikme eraldiseisvad panused
+
+### Aivar
+* Tokenitega turvalisuse frontend arendus
+* Mobiilivaade
+* Mänguga taasühinemine pärast sessiooni katke(sta)mist
+* Vajalike mänguandmete hoiustamine brauseri kohalikus andmebaasis
+* Veateadete kuvamine
+
+### Nils
+* Mängu koondtulemused graafikuna
+* Administraatori paneel (backend + frontend)
+* Taimeri kuvamine
+* Sisse logimise võimaldamine (backend + frontend), sh Sping Security
+* Veateadete kuvamine
+
+### Andero
+* Tokenitega autoriseerimine võltsimise takistamiseks
+* Taimer (backend), sh mängu raundide vahele jätmine, kui kõik (kes saavad) on vastanud
+* Küsimuste andmebaasi muutmise tugi
+* Dokumentatsioon
+* Deployment, skriptid (sh automaatne backup, logid, jms)
+* Backend ja API testid
+
 # 2. iteratsiooni aruanne
 
 ## Mis on meie toode lühidalt
