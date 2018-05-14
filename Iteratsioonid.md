@@ -53,7 +53,7 @@ Dokumentatsiooni on ohtralt juurde tekitatud.
 * Mängu koondtulemused graafikuna
 * Administraatori paneel (backend + frontend)
 * Taimeri kuvamine
-* Sisse logimise võimaldamine (backend + frontend), sh Sping Security
+* Sisse logimise võimaldamine (backend + frontend), sh Spring Security
 * Veateadete kuvamine
 
 ### Andero
