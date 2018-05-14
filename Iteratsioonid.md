@@ -33,6 +33,7 @@ Positiivne:
 4) Lihtne.
 5) Väga dimm disain, küsimused ja vastused jooksid sujuvalt ja kõik oli arusaadav.
 6) Nupud muutuvad sujuvalt suureks.
+7) Esileht on päris stiilne.
 
 Negatiivne:
 1) Vastajad võiks küsimusi näha oma aknas.
@@ -45,10 +46,28 @@ Negatiivne:
 8) Start Game nupp ei tööta
 9) Kui uuesti lehekülg laadida, siis redirectitakse kohe vanasse mänguseanssi.
 10) Nupud võiks ka sujuvalt väikeseks tagasi muutuda.
+11) Suurel ekraanil on kogu sisu üleval keskel ja suur osa pinnast on tühi.
+12) Administraatori paneelis inimese pilt ja sisendikastid on liiga välja venitatud.
+13) Miks on vaja "Confirm" eraldi vajutada "Start Game" peale?
+14) Lobby vaates on mängu kood liiga vasakul, ei hoia keskele.
+15) Join Game lehel comic sans on veits jarring, aga see on maitse asi.
+16) Join ja Back nupud on sama suured kui pealkiri, võiksid olla väiksemad.
+17) About leht on mõttetu, inimesed ei loe manuaale. Enne mängu alustamist võiks olla ära seletatud kõik.
+18) Pärast mängu alustamist inimeste nimekirja näitamine võtab liiga palju aega.
+19) Nupule vajutades tuleb kole kastike ümber.
+20) Tühja input lahtrit saab vastusena submittida.
+21) Results lehel võiks ka olla liikuv taimer, et ei oota lihtsalt tühja.
+22) Unregister asemel võiks olla Remove.
+23) Graafikul pole vaja mouse-over asja, midagi see value ei ütle selle juures.
 
 Ettepanekud:
 1) Kui mäng on loodud või mänguga ühinetud, võiks saada tagasi esialgsesse vaatesse ka minna ning seega lahti ühendada ennast olemasolevast mänguseansist.
 2) Võiks olla mingi juhend, kuidas äppi kasutada, lühidalt.
+3) Sisendväljadel võiks olla placeholderitena näiteväärtused. Ning üleüldse kõikidel input väljadel võiks olla label-id.
+4) Võiks olla igal pool kirjas, et palun kõik väljad täita, kuna kõik väljad on igal pool kohustuslikud.
+5) Mängijate nimekirja ees võiks olla mingisugune label "Players".
+6) Teiste inimeste järgi ootamisel võiks ka olla liikuv taimer.
+7) Kõik "back" nupud võiks olla lihtsalt väike nooleke lehe üleval servas.
 
 ## Mida tegime siiamaani 2. ja 3. iteratsiooni vahel (suuremad ülesanded)
 
