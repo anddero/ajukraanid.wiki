@@ -33,7 +33,7 @@ Kuidas aru saada:
 
 ### Mängu kui põhiobjekti olekudiagramm
 Diagramm näitab, missugustes olekutes saab mäng olla ning missugused (automatiseeritud või manuaalsed) protsessid olekumuutuseid põhjustavad.
-[[https://github.com/anddero/ajukraanid/blob/master/img/Game%20State%20Diagram.png|alt=GameStateDiagram]]
+[[https://github.com/anddero/ajukraanid/blob/master/img/Game%20State%20Diagram.PNG|alt=GameStateDiagram]]
 
 ### Tegevusdiagramm
 Diagramm näitab, missugused tegutsejad on seotud rakendusega (8. mai 2018 seisuga) ning missuguseid tegevusi nad teha saavad.
