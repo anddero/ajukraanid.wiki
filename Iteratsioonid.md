@@ -18,9 +18,9 @@
 Enamikel tekib tunne, et kõik on katki, kui nuppudele vajutamisel mitte midagi ei juhtu. Probleem on selles, et backendist tulevad veateated peaks olema mängijatele nähtavad, vastasel juhul tekib tunne, et nupud ei tee midagi.
 
 Prooviti pommitada backendi igasuguste huvitavate mängijate nimedega:
-* rm -rf
-* <script>alert("hi")</alert>
-* ' or '1'='1
+* `rm -rf`
+* `<script>alert("hi")</alert>`
+* `' or '1'='1`
 
 Kõiki neid kuvas frontend ilusti ja normaalselt, ilma kahju tekitamata.
 
