@@ -13,6 +13,21 @@
 Ülesandeid kokku 2. ja 3. iteratsiooni vahel: 29.
 [[https://github.com/anddero/ajukraanid/blob/master/img/Burndown3.png|alt=Burndown]]
 
+### Andmebaasi diagramm
+Kuidas aru saada:
+* Sinisega on tähistatud objektid, mis on seotud ühe konkreetse tegutsejaga ning mille olekut tegutsejad otseselt kontrollivad.
+  - **games** - seotud mängu *host*iga
+  - **players** - seotud mängijaga
+  - mõlema kontrollimiseks on vajalik *token*
+* Kollasega on tähistatud objektid, mis on vajalikud mängimise protsessi loogika realiseerimiseks.
+  - **questions** - küsimused, mis valitakse andmebaasist automaatselt mängu loomishetkel
+  - **answers** - mängijate poolt antud vastused küsimustele
+  - **evaluations** - mängijate poolt antud hinnangud teiste mängijate vastustele
+* Valgega on tähistatud objektid, mis on andmebaasi administreerimise alamsüsteemi realiseerimiseks ning pole otseselt seotud mängimise etapiga.
+  - **plain_questions** - küsimuste andmebaas, mida saab läbi administraatori paneeli muuta ja uuendada
+  - **application_users** - administraatorite poolt käsitsi registreeritud kasutajad, kes pääsevad ligi administraatori paneelile
+[[https://github.com/anddero/ajukraanid/blob/master/img/Database.png|alt=Database]]
+
 ## Tagasiside küsitluse kokkuvõte
 
 Enamikel tekib tunne, et kõik on katki, kui nuppudele vajutamisel mitte midagi ei juhtu. Probleem on selles, et backendist tulevad veateated peaks olema mängijatele nähtavad, vastasel juhul tekib tunne, et nupud ei tee midagi.
