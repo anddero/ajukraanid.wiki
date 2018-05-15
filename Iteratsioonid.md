@@ -33,6 +33,12 @@ Kuidas aru saada:
 
 [[https://github.com/anddero/ajukraanid/blob/master/img/Database.png|alt=Database]]
 
+### Vue komponentide diagramm
+
+Vue komponendid ja routeri lingid.
+
+[[https://github.com/anddero/ajukraanid/blob/master/img/VueComponentRoutingDiagramm.PNG|alt=VueComponents]]
+
 ### Mängu kui põhiobjekti olekudiagramm
 Diagramm näitab, missugustes olekutes saab mäng olla ning missugused (automatiseeritud või manuaalsed) protsessid olekumuutuseid põhjustavad.
 
