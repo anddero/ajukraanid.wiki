@@ -1,6 +1,7 @@
 # Main Information
 
 ## News:
+* [Mar 5th, 2019] Project archived.
 * [May 5th, 2018] The game can be played live at http://ajukraanid.ga/ which is a registered domain name redirecting to the web server http://dijkstra.cs.ttu.ee/~nilill/tarkvaratehnika/
 * [Apr 27th, 2018] Backend IP has changed: http://18.188.242.2
 * [Apr 7th, 2018] Extensive updates to JSON Messages documentation.
